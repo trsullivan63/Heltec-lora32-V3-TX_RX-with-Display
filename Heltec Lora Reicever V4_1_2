@@ -103,6 +103,7 @@ void setup() {
   Serial.println(__FILENAME__);//Prints File Name to Serial Monitor
   Serial1.begin(9600, SERIAL_8N1, DY_RX_PIN, DY_TX_PIN);
   player.begin();
+  delay(500);
   player.setVolume(20); // 0 to 30 
 
   // Enable the battery voltage divider circuit
